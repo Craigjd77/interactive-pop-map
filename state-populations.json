@@ -1,0 +1,257 @@
+[
+  {
+    "state": "Alabama",
+    "population": 4822023,
+    "postal": "AL"
+  },
+  {
+    "state": "Alaska",
+    "population": 731449,
+    "postal": "AK"
+  },
+  {
+    "state": "Arizona",
+    "population": 6553255,
+    "postal": "AZ"
+  },
+  {
+    "state": "Arkansas",
+    "population": 2949131,
+    "postal": "AR"
+  },
+  {
+    "state": "California",
+    "population": 38041430,
+    "postal": "CA"
+  },
+  {
+    "state": "Colorado",
+    "population": 5187582,
+    "postal": "CO"
+  },
+  {
+    "state": "Connecticut",
+    "population": 3590347,
+    "postal": "CT"
+  },
+  {
+    "state": "Delaware",
+    "population": 917092,
+    "postal": "DE"
+  },
+  {
+    "state": "District of Columbia",
+    "population": 632323,
+    "postal": "DC"
+  },
+  {
+    "state": "Florida",
+    "population": 19317568,
+    "postal": "FL"
+  },
+  {
+    "state": "Georgia",
+    "population": 9919945,
+    "postal": "GA"
+  },
+  {
+    "state": "Hawaii",
+    "population": 1392313,
+    "postal": "HI"
+  },
+  {
+    "state": "Idaho",
+    "population": 1595728,
+    "postal": "ID"
+  },
+  {
+    "state": "Illinois",
+    "population": 12875255,
+    "postal": "IL"
+  },
+  {
+    "state": "Indiana",
+    "population": 6537334,
+    "postal": "IN"
+  },
+  {
+    "state": "Iowa",
+    "population": 3074186,
+    "postal": "IA"
+  },
+  {
+    "state": "Kansas",
+    "population": 2885905,
+    "postal": "KS"
+  },
+  {
+    "state": "Kentucky",
+    "population": 4380415,
+    "postal": "KY"
+  },
+  {
+    "state": "Louisiana",
+    "population": 4601893,
+    "postal": "LA"
+  },
+  {
+    "state": "Maine",
+    "population": 1329192,
+    "postal": "ME"
+  },
+  {
+    "state": "Maryland",
+    "population": 5884563,
+    "postal": "MD"
+  },
+  {
+    "state": "Massachusetts",
+    "population": 6646144,
+    "postal": "MA"
+  },
+  {
+    "state": "Michigan",
+    "population": 9883360,
+    "postal": "MI"
+  },
+  {
+    "state": "Minnesota",
+    "population": 5379139,
+    "postal": "MN"
+  },
+  {
+    "state": "Mississippi",
+    "population": 2984926,
+    "postal": "MS"
+  },
+  {
+    "state": "Missouri",
+    "population": 6021988,
+    "postal": "MO"
+  },
+  {
+    "state": "Montana",
+    "population": 1005141,
+    "postal": "MT"
+  },
+  {
+    "state": "Nebraska",
+    "population": 1855525,
+    "postal": "NE"
+  },
+  {
+    "state": "Nevada",
+    "population": 2758931,
+    "postal": "NV"
+  },
+  {
+    "state": "New Hampshire",
+    "population": 1320718,
+    "postal": "NH"
+  },
+  {
+    "state": "New Jersey",
+    "population": 8864590,
+    "postal": "NJ"
+  },
+  {
+    "state": "New Mexico",
+    "population": 2085538,
+    "postal": "NM"
+  },
+  {
+    "state": "New York",
+    "population": 19570261,
+    "postal": "NY"
+  },
+  {
+    "state": "North Carolina",
+    "population": 9752073,
+    "postal": "NC"
+  },
+  {
+    "state": "North Dakota",
+    "population": 699628,
+    "postal": "ND"
+  },
+  {
+    "state": "Ohio",
+    "population": 11544225,
+    "postal": "OH"
+  },
+  {
+    "state": "Oklahoma",
+    "population": 3814820,
+    "postal": "OK"
+  },
+  {
+    "state": "Oregon",
+    "population": 3899353,
+    "postal": "OR"
+  },
+  {
+    "state": "Pennsylvania",
+    "population": 12763536,
+    "postal": "PA"
+  },
+  {
+    "state": "Rhode Island",
+    "population": 1050292,
+    "postal": "RI"
+  },
+  {
+    "state": "South Carolina",
+    "population": 4723723,
+    "postal": "SC"
+  },
+  {
+    "state": "South Dakota",
+    "population": 833354,
+    "postal": "SD"
+  },
+  {
+    "state": "Tennessee",
+    "population": 6456243,
+    "postal": "TN"
+  },
+  {
+    "state": "Texas",
+    "population": 26059203,
+    "postal": "TX"
+  },
+  {
+    "state": "Utah",
+    "population": 2855287,
+    "postal": "UT"
+  },
+  {
+    "state": "Vermont",
+    "population": 626011,
+    "postal": "VT"
+  },
+  {
+    "state": "Virginia",
+    "population": 8185867,
+    "postal": "VA"
+  },
+  {
+    "state": "Washington",
+    "population": 6897012,
+    "postal": "WA"
+  },
+  {
+    "state": "West Virginia",
+    "population": 1855413,
+    "postal": "WV"
+  },
+  {
+    "state": "Wisconsin",
+    "population": 5726398,
+    "postal": "WI"
+  },
+  {
+    "state": "Wyoming",
+    "population": 576412,
+    "postal": "WY"
+  }
+]

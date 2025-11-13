@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Population Morph Map</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>United States Population Morph Map</h1>
+    <p>Adjust populations to see how the map reshapes. Drill down to counties for deeper insight.</p>
+  </header>
+  <main>
+    <section class="map-panel">
+      <div class="controls">
+        <label for="state-search">Find state</label>
+        <input id="state-search" type="search" placeholder="Search states…" autocomplete="off" list="state-options">
+        <button id="reset-button" type="button">Reset to Actual Population</button>
+      </div>
+      <div class="map-stage">
+        <svg id="us-map" viewBox="0 0 960 600" role="img" aria-label="Interactive map of the United States"></svg>
+        <div id="map-tooltip" role="status" aria-live="polite" hidden></div>
+      <datalist id="state-options">
+        <option value="Alabama"></option>
+        <option value="Alaska"></option>
+        <option value="Arizona"></option>
+        <option value="Arkansas"></option>
+        <option value="California"></option>
+        <option value="Colorado"></option>
+        <option value="Connecticut"></option>
+        <option value="Delaware"></option>
+        <option value="District of Columbia"></option>
+        <option value="Florida"></option>
+        <option value="Georgia"></option>
+        <option value="Hawaii"></option>
+        <option value="Idaho"></option>
+        <option value="Illinois"></option>
+        <option value="Indiana"></option>
+        <option value="Iowa"></option>
+        <option value="Kansas"></option>
+        <option value="Kentucky"></option>
+        <option value="Louisiana"></option>
+        <option value="Maine"></option>
+        <option value="Maryland"></option>
+        <option value="Massachusetts"></option>
+        <option value="Michigan"></option>
+        <option value="Minnesota"></option>
+        <option value="Mississippi"></option>
+        <option value="Missouri"></option>
+        <option value="Montana"></option>
+        <option value="Nebraska"></option>
+        <option value="Nevada"></option>
+        <option value="New Hampshire"></option>
+        <option value="New Jersey"></option>
+        <option value="New Mexico"></option>
+        <option value="New York"></option>
+        <option value="North Carolina"></option>
+        <option value="North Dakota"></option>
+        <option value="Ohio"></option>
+        <option value="Oklahoma"></option>
+        <option value="Oregon"></option>
+        <option value="Pennsylvania"></option>
+        <option value="Rhode Island"></option>
+        <option value="South Carolina"></option>
+        <option value="South Dakota"></option>
+        <option value="Tennessee"></option>
+        <option value="Texas"></option>
+        <option value="Utah"></option>
+        <option value="Vermont"></option>
+        <option value="Virginia"></option>
+        <option value="Washington"></option>
+        <option value="West Virginia"></option>
+        <option value="Wisconsin"></option>
+        <option value="Wyoming"></option>
+      </datalist>
+      </div>
+      <div class="map-utilities">
+        <div id="map-legend" aria-hidden="true">
+          <strong>Share of Total Population</strong>
+          <div class="legend-scale">
+            <span id="legend-min">0%</span>
+            <div class="legend-gradient"></div>
+            <span id="legend-max">100%</span>
+          </div>
+        </div>
+        <div id="map-hints">
+          <p>Hover to compare population share, click a state for counties. Use <kbd>R</kbd> to reset, <kbd>Esc</kbd> to close panels.</p>
+        </div>
+      </div>
+    </section>
+    <section class="data-panel">
+      <h2>State Populations</h2>
+      <div id="state-list"></div>
+    </section>
+  </main>
+  <aside id="county-panel" hidden>
+    <div class="panel-header">
+      <h2 id="county-title">County Drilldown</h2>
+      <div class="panel-actions">
+        <button id="collapse-county" type="button" aria-label="Collapse county view">Hide</button>
+        <button id="reset-county" type="button">Reset to Actual</button>
+        <button id="close-county" type="button" aria-label="Close county view">×</button>
+      </div>
+    </div>
+    <div class="county-content">
+      <div class="county-map-stage">
+        <svg id="county-map" viewBox="0 0 600 600"></svg>
+        <div id="county-tooltip" hidden></div>
+      </div>
+      <div id="county-list"></div>
+    </div>
+  </aside>
+  <button id="open-county-panel" class="panel-tab" hidden>Show Counties</button>
+  <footer>
+    <small>Data sources: U.S. Census Bureau (2023 estimates). Map projection: Albers USA.</small>
+  </footer>
+</body>
+</html>
